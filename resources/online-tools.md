@@ -4,6 +4,7 @@
 
 | Resource | Scope described by provider | Considerations |
 | --- | --- | --- |
+| [AI Code Detector](https://ai-code-detector.com/for-teachers) | AI-generated code detection for classrooms | Free single-file checks; batch ZIP and PDF/CSV reports on the paid tier. |
 | [AI or Not](https://www.aiornot.com/) | Synthetic media and text detection | Check supported formats and API terms. |
 | [Copyleaks](https://copyleaks.com/ai-detector) | Text and media detection | Review product-specific limits and integrations. |
 | [GPTZero](https://gptzero.me/) | Text detection and writing review | Do not use scores alone for academic sanctions. |
